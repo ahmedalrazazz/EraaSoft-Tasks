@@ -53,3 +53,22 @@ class Program
         }
     }
 }
+/* Standard Numeric Format Strings in C#
+   
+   Why does {X + Y:C} output $30.00
+   
+   In Console.WriteLine($"Equation: {X} + {Y} = {X + Y:C}"); string interpolation ($) evaluates X + Y (10 + 20 = 30) and applies the :C (Currency) standard format specifier. Based on the current system culture, it formats the number as currency with two decimal places by default, producing $30.00  
+   
+   
+   What is its benefit
+   
+   Formats numbers cleanly (currency, percentages, or thousands separators) without manual string formatting Adapts automatically to the user's regional / culture settings ($ vs. other currencies or decimal symbols) Keeps code shorter, clearer, and less error-prone 
+   
+   Another Specifier Example
+   
+   double discount = 0.25;
+   int balance = 15000;
+   
+   Console.WriteLine($"Discount: {discount:P0}");  // 25%
+   Console.WriteLine($"Balance:  {balance:N2}");  // 15,000.00
+   */
